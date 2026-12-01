@@ -20,7 +20,7 @@
 <br/>
 
 <img src="https://img.shields.io/badge/Status-Open%20to%20Work-2EA043?style=for-the-badge&logo=statuspage&logoColor=white"/>
-<img src="https://img.shields.io/badge/CGPA-3.5%2F4.0-58A6FF?style=for-the-badge&logo=googlescholar&logoColor=white"/>
+<img src="https://img.shields.io/badge/CGPA-3.43%2F4.0-58A6FF?style=for-the-badge&logo=googlescholar&logoColor=white"/>
 <img src="https://img.shields.io/badge/Focus-Full--Stack%20%7C%20HCI%20%7C%20ML-A371F7?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Based%20in-BRAC%20University-1F6FEB?style=for-the-badge&logo=googlescholar&logoColor=white"/>
 
