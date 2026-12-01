@@ -47,7 +47,7 @@ I'm a Computer Science and Engineering senior at **BRAC University**, working as
 
 - 🔬 **Research:** Digital accessibility, adaptive interfaces, assistive technology for Bangla-speaking learners with dyslexia
 - 💻 **Engineering:** Full-stack web, DevOps, systems programming, ML pipelines
-- 🎓 **Education:** B.Sc. in CSE, BRAC University (2023 – 2026)
+- 🎓 **Education:** B.Sc. in CSE, BRAC University (2022 – 2026)
 - 🦁 **Leadership:** Membership Chairperson, Leo Club of Dhaka Aristocrat · District Technical Coordinator, Lions Clubs International
 - 🌐 **Languages:** Bangla (native), English (professional) — learning German, Mandarin, Japanese
 - 🚀 **Teaching:** Algorithms & Dynamic Programming on **[YouTube](https://www.youtube.com/@ahnafjahin3003)**
